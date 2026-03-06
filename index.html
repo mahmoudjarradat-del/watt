@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر ابو وتين | Abu Watteen Store</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* إعدادات عامة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* أسود فاخر */
+    color: #fff;
+}
+
+/* الهيدر */
+header {
+    background-color: #1a1a1a;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #c5a059; /* ذهبي */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #c5a059;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #c5a059;
+}
+
+/* قسم الـ Hero */
+.hero {
+    height: 400px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('hero-bg.jpg');
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.btn {
+    background-color: #c5a059;
+    color: #000;
+    padding: 10px 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* شبكة المنتجات */
+.products {
+    padding: 50px 10%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #c5a059;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background-color: #1a1a1a;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #333;
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    border-color: #c5a059;
+}
+
+.product-card img {
+    max-width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.price {
+    color: #c5a059;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.add-to-cart {
+    background: transparent;
+    border: 1px solid #c5a059;
+    color: #c5a059;
+    padding: 8px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-to-cart:hover {
+    background: #c5a059;
+    color: #000;
+}
+</style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">متجر Wateen</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="perfumes.html">العطور</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li><a href="cart.html">السلة</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>عالم الفخامة بين يديك !</h1>
+            <p>اكتشف تشكيلة حصرية من عطور "خمرة" ومن افضل العطور العالمية.</p>
+            <button class="btn" onclick="window.location.href='perfumes.html'">تسوق الآن</button>
+        </div>
+    </section>
+
+    <section class="products">
+        <h2 class="section-title">وصل حديثاً</h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <img src="photos/Khamra.jpg" alt="عطر خمرة" width="300px">
+                <h3>عطر خمرة</h3>
+                <p class="price"><del>40₪</del><br>15₪</p>
+                <button class="add-to-cart">أضف للسلة</button>
+            </div>
+            
+            <div class="product-card">
+                <img src="photos/Fars.jpg" alt="عطر الفرسان" width="300px">
+                <h3>عطر قائد الفرسان</h3>
+                <p class="price"><del>40₪</del><br>15₪</p>
+                <button class="add-to-cart">أضف للسلة</button>
+            </div>
+                        
+        </div>
+    </section>
+
+</body>
+</html>

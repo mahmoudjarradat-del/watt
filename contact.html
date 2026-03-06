@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا | النخبة للعطور والساعات</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #0f0f0f; /* خلفية داكنة فاخرة */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        .contact-container { width: 90%; max-width: 700px; }
+
+        .contact-card {
+            background: #1a1a1a; /* لون بطاقة داكن */
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(197, 160, 89, 0.2); /* ظل ذهبي خفيف */
+            text-align: center;
+            border: 1px solid #333;
+        }
+
+        .contact-header i { font-size: 3rem; color: #c5a059; margin-bottom: 15px; }
+        .contact-header h1 { font-size: 2rem; color: #c5a059; margin-bottom: 10px; }
+        .contact-header p { color: #aaa; margin-bottom: 30px; }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            text-decoration: none;
+            background: #252525;
+            border-radius: 12px;
+            border: 1px solid #333;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-5px);
+            border-color: #c5a059;
+        }
+
+        .icon-box {
+            width: 50px; height: 50px; border-radius: 10px;
+            display: flex; justify-content: center; align-items: center;
+            font-size: 1.5rem; margin-left: 15px;
+        }
+
+        .details { text-align: right; }
+        .details span { display: block; font-size: 0.75rem; color: #888; }
+        .details strong { color: #fff; font-size: 0.9rem; }
+
+        /* ألوان الأيقونات الفاخرة */
+        .whatsapp .icon-box { background: #1e3a29; color: #25D366; }
+        .email .icon-box { background: #2a2a2a; color: #c5a059; }
+        .facebook .icon-box { background: #1a2a4a; color: #4267B2; }
+        .instagram .icon-box { background: #3a1a2a; color: #E1306C; }
+
+        .contact-footer {
+            margin-top: 30px; padding-top: 20px;
+            border-top: 1px solid #333; color: #c5a059; font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) { .contact-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <div class="contact-container">
+        <section class="contact-card">
+            <div class="contact-header">
+                <i class="fas fa-gem"></i>
+                <h1>تواصل مع النخبة</h1>
+                <p>نحن في خدمتكم دائماً لتقديم تجربة تسوق استثنائية.</p>
+            </div>
+
+            <div class="contact-grid">
+                <a href="#" class="contact-item whatsapp">
+                    <div class="icon-box"><i class="fab fa-whatsapp"></i></div>
+                    <div class="details">
+                        <span>واتساب</span>
+                        <strong>+972 56 901 3094</strong>
+                    </div>
+                </a>
+
+                <a href="#" class="contact-item email">
+                    <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                    <div class="details">
+                        <span>البريد الإلكتروني</span>
+                        <strong>info@luxestore.com</strong>
+                    </div>
+                </a>
+
+                <a href="#" class="contact-item facebook">
+                    <div class="icon-box"><i class="fab fa-facebook-f"></i></div>
+                    <div class="details">
+                        <span>فيسبوك</span>
+                        <strong>LuxeStore</strong>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/abuwateen266/" target="_blank" class="contact-item instagram">
+                    <div class="icon-box"><i class="fab fa-instagram"></i></div>
+                    <div class="details">
+                        <span>إنستغرام</span>
+                        <strong>@abuwateen266</strong>
+                    </div>
+                </a>
+            </div>
+
+            <div class="contact-footer">
+                <p>ساعات العمل: يومياً من 10:00 ص إلى 11:00 م</p>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
